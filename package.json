@@ -1,0 +1,18 @@
+{
+  "name": "wakatime-pi",
+  "version": "0.1.0",
+  "description": "omp → wakatime/wakapi AI 活动上报插件：监听 turn_end，从会话 usage 采集 token 数，通过 wakatime-cli --extra-heartbeats 发送 AI 心跳",
+  "license": "BSD-3-Clause",
+  "keywords": [
+    "omp",
+    "wakatime",
+    "wakapi",
+    "time-tracking",
+    "ai"
+  ],
+  "omp": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  }
+}
